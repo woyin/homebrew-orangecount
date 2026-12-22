@@ -5,27 +5,27 @@
 class Orangecount < Formula
   desc "Beancount v3 superset engine with Fava-compatible UI and BQL query CLI"
   homepage "https://github.com/woyin/orangecount"
-  version "0.4.0"
+  version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-darwin-arm64"
-      sha256 "e882f5a0a41491e181ed3eefa059c1dcf982eb92963b944cb2321c5512f838e2"
+      sha256 ""
     end
     on_intel do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-darwin-amd64"
-      sha256 "268e09736deae11e13950c9ec7329abe5d81ede53af7dca8651d2473e9e29d1e"
+      sha256 ""
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-linux-arm64"
-      sha256 "2ff4e8977ea3303be6bda31bcb8714f9bd46d3bc5ac7c9be82751a24dd7c594d"
+      sha256 ""
     end
     on_intel do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-linux-amd64"
-      sha256 "8d8a2e7554baa92cd5bd6e3fa3b0462afa5bb82cca261f2ed267ea84dd772672"
+      sha256 ""
     end
   end
 
