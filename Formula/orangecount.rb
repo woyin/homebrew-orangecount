@@ -11,21 +11,21 @@ class Orangecount < Formula
   on_macos do
     on_arm do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-darwin-arm64"
-      sha256 ""
+      sha256 "a0bbaa0e64ad19da3a83f7fb2c4a420d2c2e42ff9471d9d3f6b8cee72a1f4c5c"
     end
     on_intel do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-darwin-amd64"
-      sha256 ""
+      sha256 "4a9cacb749493e1e66ae8d257d49adca941113f5e2968d982b0a5cd77a560df3"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-linux-arm64"
-      sha256 ""
+      sha256 "416de30f6def571160de6d3436fcf9dbf3b8c1e368f469c135476be0ee4f5aab"
     end
     on_intel do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-linux-amd64"
-      sha256 ""
+      sha256 "c1ad5a69fc7040f5f818cb99792a74bcd6102c3fa51c7af14e4f8012f7aca12c"
     end
   end
 
