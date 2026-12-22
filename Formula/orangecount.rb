@@ -5,27 +5,27 @@
 class Orangecount < Formula
   desc "Beancount v3 superset engine with Fava-compatible UI and BQL query CLI"
   homepage "https://github.com/woyin/orangecount"
-  version "0.3.11"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-darwin-arm64"
-      sha256 "66c64f0f6b9b799aae9023fba0d905c1e2a21f7aafe50df2836a994d7fcd0f23"
+      sha256 "e882f5a0a41491e181ed3eefa059c1dcf982eb92963b944cb2321c5512f838e2"
     end
     on_intel do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-darwin-amd64"
-      sha256 "ee5cd516efed7c30e038104ddc84fe6787f668ba82d13a575e12ceb56916ac94"
+      sha256 "268e09736deae11e13950c9ec7329abe5d81ede53af7dca8651d2473e9e29d1e"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-linux-arm64"
-      sha256 "f6d1ca11b926ba38c9df87c55635d3d7ec88343df18e5cdfc0cb62330721952a"
+      sha256 "2ff4e8977ea3303be6bda31bcb8714f9bd46d3bc5ac7c9be82751a24dd7c594d"
     end
     on_intel do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-linux-amd64"
-      sha256 "3f20f1c84680903ffc292cbfb84657dd508bd7fc443e865d9da839df78d04f7b"
+      sha256 "8d8a2e7554baa92cd5bd6e3fa3b0462afa5bb82cca261f2ed267ea84dd772672"
     end
   end
 
@@ -39,10 +39,10 @@ class Orangecount < Formula
     <<~EOS
       OrangeCount is a local tool: it reads and writes only the ledger you
       point it at. Start the web workbench with:
-        orangecount serve --semantics v3 --addr 127.0.0.1:5100 /path/to/main.bean
+        orangecount serve --addr 127.0.0.1:5100 /path/to/main.bean
 
-      Pass --semantics v3 for a Beancount v3 ledger; the default profile is
-      legacy. The user guide is docs/user-guide.md in the source repository.
+      The default semantics profile is v3; pass --semantics legacy for legacy
+      behavior. The user guide is docs/user-guide.md in the source repository.
     EOS
   end
 
