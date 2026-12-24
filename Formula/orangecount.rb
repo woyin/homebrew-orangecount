@@ -5,27 +5,27 @@
 class Orangecount < Formula
   desc "Beancount v3 superset engine with Fava-compatible UI and BQL query CLI"
   homepage "https://github.com/woyin/orangecount"
-  version "0.6.0"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-darwin-arm64"
-      sha256 "8a7c8b4158cdf153e1524751be9bce91a2235e4d1d7899e38f02bede5aa6320e"
+      sha256 "212567b6d6d641620bdda3526fa1204d74084b65068f4e879e6a81219edfc63e"
     end
     on_intel do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-darwin-amd64"
-      sha256 "a4f9aa071d7d7f6407b79689db4e711523923ba0a450b2eb0f8144e566c7ab2c"
+      sha256 "616f564e85cf3b993336e5320fef70c40a73ca311db71129d8736110d5056583"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-linux-arm64"
-      sha256 "fe674803401e44ea376ce3dc579ad63f43aefb72132d0b996d3c21f7a6fc7190"
+      sha256 "cc6428437587ba433327427e2cd5a9a608eb50543019f7e800a8fe8eca8c322a"
     end
     on_intel do
       url "https://github.com/woyin/orangecount/releases/download/v#{version}/orangecount-linux-amd64"
-      sha256 "5dbec30b637320b0ad1e73108b191e98044c5b9f8f7896dc16c9b450f6e45d0c"
+      sha256 "8f62cd30c6564f51674139d168ea0a93734be33cdcf1a47733ce3ba194f1b7ac"
     end
   end
 
